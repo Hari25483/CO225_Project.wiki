@@ -35,8 +35,8 @@
                  <!--basic styling for the headings, better practice to do the same in a css file as the styling is same for all headers-->
                     <h3 style = "background: black; color: white">Introduction</h3>
                     <article>
-                    <p>Some content about the main topic, for example Java documentation introduction about the language
-                        </article>
+                    <p>A cryptocurrency, crypto-currency, or crypto is a digital currency designed to work as a medium of exchange through a computer network that is not reliant on any central authority, such as a government or bank, to uphold or maintain it. This auction application is an evironment where users can bid for any availble crypto currencies in the auction. This will be a source which can have more than 1000 crypto currencies in the auction itself where the base price of the currency will be universal at the transaction time. This application mainly focuses on connecting buyers and sellers through auctions of more than 1000 different cryptocurrencies with their base price starting from the actual value at the buying time, and it increases as bidding goes on. Users can bid for different currencies at the same time here.
+                   </article>
                 </section>
                 <section class="main-section" id="What_you_should_already_know">
                     <h3 style = "background: black; color: white">What you should already know</h3>
