@@ -62,7 +62,7 @@
                     </article>
                 </section>
                 <section class="main-section" id="Topic_1">
-                    <h3 style = "background: black; color: white">Topic 1</h3>
+                    <h3 style = "background: black; color: white">Tech Stack</h3>
                     <article>
                          Java<br>
                         Spring Boot <br>
