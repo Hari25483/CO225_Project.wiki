@@ -64,7 +64,11 @@
                 <section class="main-section" id="Topic_1">
                     <h3 style = "background: black; color: white">Topic 1</h3>
                     <article>
-                        Getting started with the actual documentation content
+                         Java<br>
+                        Spring Boot <br>
+                        Heroku <br>
+                        Cloud Firestore <br>
+                        Android Studio <br>
                         <code>This would come in a different color and font indicating lines of code
                         </code>
                     </article>
