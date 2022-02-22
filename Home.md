@@ -64,6 +64,7 @@
                 <section class="main-section" id="Topic_1">
                     <h3 style = "background: black; color: white">Tech Stack</h3>
                     <article>
+                        <h4>Front End</h4>
                          <li>Java</li><br>
                         Spring Boot <br>
                         Heroku <br>
