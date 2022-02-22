@@ -65,11 +65,14 @@
                     <h3 style = "background: black; color: white">Tech Stack</h3>
                     <article>
                         <h4>Front End</h4>
+                          <li>Android Studio </li><br>
+                        <h4>Back End</h4>
                          <li>Java</li><br>
-                        Spring Boot <br>
-                        Heroku <br>
-                        Cloud Firestore <br>
-                        Android Studio <br>
+                        <li>Spring Boot </li><br>
+                        <li>Heroku </li><br>
+                        <h4>Database</h4>
+                        <li>Cloud Firestore</li> <br>
+                        
                         <code>This would come in a different color and font indicating lines of code
                         </code>
                     </article>
