@@ -73,8 +73,7 @@
                         <h4>Database</h4>
                         <li>Cloud Firestore</li> <br>
                         
-                        <code>This would come in a different color and font indicating lines of code
-                        </code>
+                        
                     </article>
                 </section>
                 <section class="main-section" id="Topic_2">
