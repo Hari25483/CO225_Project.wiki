@@ -71,8 +71,7 @@
                         <li>Spring Boot </li><br>
                         <li>Heroku </li><br>
                         <h4>Database</h4>
-                        <li>Cloud Firestore</li> <br>
-                        
+                        <li>Cloud Firestore</li> <br>    
                 </section>
             </main>
         </div>
