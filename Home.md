@@ -73,14 +73,6 @@
                         <h4>Database</h4>
                         <li>Cloud Firestore</li> <br>
                         
-                        
-                    </article>
-                </section>
-                <section class="main-section" id="Topic_2">
-                    <h3 style = "background: black; color: white">Topic 2</h3>
-                    <p>
-Another topic about the main topic, for example, if the topic is Java, this could be variables or data types in Java
-                    </p>
                 </section>
             </main>
         </div>
