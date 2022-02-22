@@ -64,10 +64,13 @@
                 <section class="main-section" id="Topic_1">
                     <h3 style = "background: black; color: white">Tech Stack</h3>
                     <article>
-                         Java<br>
+<h4>Back end </h4>
+                        Java<br>
                         Spring Boot <br>
                         Heroku <br>
+<h4> Database </h4>
                         Cloud Firestore <br>
+<h4>Front End </h4>
                         Android Studio <br>
                         <code>This would come in a different color and font indicating lines of code
                         </code>
