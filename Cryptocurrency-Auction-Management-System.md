@@ -7,7 +7,7 @@
     <div class="row">
         <div class="col-md-2 col-sm-12 col-xs-12">
             <nav id="navbar">
-                <h3>Technical Documentation</h3>
+                <h3>Subtitles</h3>
                 <!--content stacking for smaller screens-->
                 <ul class="nav nav-pills nav-stacked">
                  <!--internal linking to the respective sections-->
@@ -39,11 +39,11 @@
                    </article>
                 </section>
                 <section class="main-section" id="What_you_should_already_know">
-                    <h3 style = "background: black; color: white">What you should already know</h3>
+                    <h3 style = "background: black; color: white">Goals</h3>
                     <article>
-                        <p>Background information before getting into the topic:</p>
+                     
 <!--creating list using html-->
-                        <li>Some list content</li>
+                        <li>Provide a platform where users can bid for upto 1000+ crypto currencies</li>
                         <li>Prerequisites.</li>
                         <li>Workings and assumptions</li>
                         <p>Any other content to be covered before learning this topic</p>
