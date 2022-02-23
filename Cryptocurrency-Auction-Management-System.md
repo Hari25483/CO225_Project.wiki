@@ -39,15 +39,18 @@
                    </article>
                 </section>
                 <section class="main-section" id="What_you_should_already_know">
-                    <h3 style = "background: black; color: white">Goals</h3>
+                    <h3 style = "background: black; color: white">Project Objectives</h3>
                     <article>
-                     
-<!--creating list using html-->
                         <li>Provide a platform where users can bid for upto 1000+ crypto currencies</li>
-                        <li>Prerequisites.</li>
-                        <li>Workings and assumptions</li>
+                        <li>Connect all type of auction admins, and users. It will Not limited to a region</li>
+                        <li>To minimize the inefficiencies and problems faced by the users by optimizing the application through multi-                threading</li>          <li>Provide a simple and straightforward User Experience</li>
+                        
+
                         <p>Any other content to be covered before learning this topic</p>
                         </artice>
+                </section>
+                <section class="main-section" id="About_Topic">
+                    <h3 style = "background: black; color: white">Product Architecture</h3>
                 </section>
                 <section class="main-section" id="About_Topic">
                     <h3 style = "background: black; color: white">About topic</h3>
