@@ -23,12 +23,12 @@
 - [x] Analysing the idea of the project and Breakdown the project into small parts.
 - [x] Create  UI/UX mockups designs according to the functionalues.
 - [x] Project presentation
-- [ ] Make required basic UI designs 
-- [ ] Implement basic Java functionalities and test 
-- [ ] Developing the API and hosting it
-- [ ] Implement the rest of the UI  and Integrate them
-- [ ] Test whether the required outcome has been achieved
-- [ ] App completion and  Final Demonstration 
+- [x] Make required basic UI designs 
+- [x] Implement basic Java functionalities and test 
+- [x] Developing the API and hosting it
+- [x] Implement the rest of the UI  and Integrate them
+- [x] Test whether the required outcome has been achieved
+- [x] App completion and  Final Demonstration 
 
 ## Team Members
 1. Ravindran Abilash - E/18/013
