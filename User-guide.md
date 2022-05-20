@@ -3,12 +3,12 @@
 
 
 
-##How to install?
+## How to install?
 *  Download the APK file and it will automatically start installing once you click the APK file.
 *  Allow required permsissions.
 
 
-##How to participate in an auction?
+## How to participate in an auction?
 Sign up to the app if you are a new user.
 If you are already and user, then login to the app using credentials.
 List of Available auctions will be shown to you. Select the one auction where you want to bid.
