@@ -17,7 +17,7 @@
 * You can bid the amount you want. Once the time of auction ends, user with highest bid for the crypto will be choosen as the winner.
 > > Happy Bidding 😇!.
 
-![not wavailable](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_223033.png|width=200)
+![not wavailable](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_223033.png | width=200)
 ![sign up page not available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_223059.png)
 ![not Available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/actual_size1.png)
 ![not Available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/actual_size2.png)
