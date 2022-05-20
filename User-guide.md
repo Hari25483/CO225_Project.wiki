@@ -20,6 +20,7 @@
 ![not wavailable](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_223033.png)
 ![sign up page not available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_223059.png)
 ![not Available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/actual_size1.png)
+![not Available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/actual_size2.png)
 
 ## How to create an auction?
 * Sign up to the app if you are a new user.
@@ -33,13 +34,16 @@
 > > Have a great time hosting auction😇.
 
 
-
-
+![not Available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/actual_size3.png)
+![not Available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/actual_size4.png)
 
 
 
 ## How to view winners?
 *  You can route between available auctions and finished auctions pages.
 *  Once you click Finished auctions, and select one of the auctions, you can view winners for each cryptos in selected auction.
+
+![not Available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/actual_6.png)
+![not Available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/actual_8.png)
 
 
