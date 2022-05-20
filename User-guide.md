@@ -19,6 +19,7 @@
 
 ![not wavailable](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_223033.png)
 ![sign up page not available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_223059.png)
+![not Available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/actual_size1.png)
 
 ## How to create an auction?
 * Sign up to the app if you are a new user.
