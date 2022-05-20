@@ -18,7 +18,7 @@ You can bid the amount you want. Once the time of auction ends, user with highes
 Happy Bidding 😇!.
 
 
-##How to creat an auction?
+## How to create an auction?
 Sign up to the app if you are a new user.
 Request the app team to be verified as an admin.
 If you are verfified as an admin, then login to the app using credentials.
