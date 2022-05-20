@@ -19,7 +19,7 @@
 
 <img src="https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_223033.png" width="200" height="400"/>
 <img src="https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_223059.png" width="200" height="400"/>
-<img src="https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_22483.png" width="200" height="400"/>
+<img src="https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_224832.png" width="200" height="400"/>
 <img src="https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/actual_size1.png" width="200" height="400"/>
 <img src="https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/actual_size2.png" width="200" height="400"/>
 
