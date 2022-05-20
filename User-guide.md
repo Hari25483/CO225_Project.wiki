@@ -27,3 +27,12 @@
 * Once you create the auction, you can see the current details of your auction.
 * You can end the auction if you want before the dead line. But no winners will be selected if you stop the auction.
 > > Have a great time hosting auction😇.
+
+
+
+
+## How to view winners?
+*  You can route between available auctions and finished auctions pages.
+*  Once you click Finished auctions, and select one of the auctions, you can view winners for each cryptos in selected auction.
+
+
