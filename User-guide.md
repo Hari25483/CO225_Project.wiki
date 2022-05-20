@@ -17,7 +17,8 @@
 * You can bid the amount you want. Once the time of auction ends, user with highest bid for the crypto will be choosen as the winner.
 > > Happy Bidding 😇!.
 
-![not Available](https://drive.google.com/file/d/11CGxXHDI4LA0ano5tb3yyAn7PKVkL53H/view?usp=sharing)
+![not wavailable](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_223033.png)
+![sign up page not available](https://github.com/Hari25483/CO225_Project/blob/main/Mobile_App/Screenshots/Screenshot_20220520_223059.png)
 
 ## How to create an auction?
 * Sign up to the app if you are a new user.
