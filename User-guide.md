@@ -34,6 +34,9 @@
 
 
 
+
+
+
 ## How to view winners?
 *  You can route between available auctions and finished auctions pages.
 *  Once you click Finished auctions, and select one of the auctions, you can view winners for each cryptos in selected auction.
