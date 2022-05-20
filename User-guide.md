@@ -1,1 +1,2 @@
 # Introduction
+### Bidder is a Mobile Application that provides an easily accessible platform for managing cryptocurrency auctions and bids for the top cryptocurrencies in the market. It supports more than a thousand of cryptocurrencies for auctions and bidding.
